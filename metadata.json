@@ -1,0 +1,6 @@
+{
+  "name": "FlowSync",
+  "description": "A modern, hyper-functional AI-powered Daily Task Management SaaS inspired by Linear, Notion, and Apple design. Features intelligent schedules, Pomodoro focus, timelines, habit tracking, and team workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
